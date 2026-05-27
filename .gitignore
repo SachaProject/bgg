@@ -1,0 +1,18 @@
+# Configuration sensible (DB credentials)
+/config/config.php
+
+# Logs applicatifs
+/log/*
+!/log/.gitkeep
+
+# IDE
+/nbproject/
+/.vscode/
+/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dossier temporaire d'uploads
+/upload/

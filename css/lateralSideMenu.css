@@ -1,0 +1,32 @@
+
+/* 
+    Created on : 16 oct. 2018, 19:14:20
+    Author     : https://bootsnipp.com/joseanmola
+*/
+
+.side-collapse-container{
+    width:100%;
+    position:relative;
+    left:0;
+    transition:left .4s;
+}
+.side-collapse-container.out{
+    left : 150px;
+}
+.side-collapse {
+    top:50px;
+    bottom:0;
+    left:0;    
+    position:fixed;
+    overflow:hidden;
+    transition:width .4s;
+    display : block;
+    padding-left:  0px;
+}
+.side-collapse.in {
+    display : none;
+}
+
+.side-collapse  .div {
+    padding-left:  0px;
+}
